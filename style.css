@@ -1,0 +1,86 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #02030a, #0b1522, #1a0f2b);
+  color: #e6eef8;
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding-top: 80px;
+}
+
+.navbar {
+  background: rgba(5, 8, 15, .85);
+}
+
+.hero {
+  padding: 80px 30px;
+  text-align: center;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 30px;
+  font-size: 1.75rem;
+  color: #ffffff;
+}
+
+.card {
+  background: rgba(8, 12, 24, .95);
+  border-radius: 12px;
+  padding: 20px;
+  color: #e6eef8;
+}
+
+.book-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  font-size: 0.98rem;
+}
+
+.book-thumb {
+  width: 100px;
+  height: 140px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+footer {
+  margin-top: 60px;
+  padding: 20px;
+  text-align: center;
+  opacity: .7;
+}
+
+/* Inputs and selects - ensure contrast */
+.form-control,
+.form-select {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  color: #e6eef8;
+}
+
+.text-muted {
+  color: #bfc8d9 !important;
+}
+
+/* Modal readability */
+.modal-content {
+  background: linear-gradient(180deg, rgba(10, 14, 24, 0.98), rgba(6, 8, 16, 0.98));
+  color: #e6eef8;
+}
+
+.book-desc {
+  line-height: 1.5;
+}
+
+/* Buttons in featured cards */
+.card .btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Make footer text a bit clearer */
+footer {
+  color: #c9d2e6;
+}
